@@ -21,6 +21,8 @@ Es una estructura dinámica de datos utilizada para almacenar datos en ejecució
 
 ## **SearchEvent**
 
+![](https://github.com/DanielSeguro/Imagenes/blob/main/Sustentacion/search.png)
+
 ## **RemoveEvent**
 
 ## **ListEvents**
