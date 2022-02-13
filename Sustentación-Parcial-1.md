@@ -25,4 +25,6 @@ Es una estructura dinámica de datos utilizada para almacenar datos en ejecució
 
 ## **RemoveEvent**
 
+![](https://github.com/DanielSeguro/Imagenes/blob/main/Sustentacion/delete.png)
+
 ## **ListEvents**
