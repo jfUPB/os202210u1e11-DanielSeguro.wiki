@@ -1,6 +1,6 @@
 ## **Stack**
 
-Se utiliza para almacenar variables locales, variables de referencia, parámetros y valores de retorno. También se utiliza para llevar el control de la invocación y retorno de los métodos.
+Es una estructura dinámica de datos que almacena la información sobre las subrutinas activas de un programa en ejecución. Cuando hacemos una llamada a una función, un bloque en el tope de la pila es reservado para guardar las variables locales junto con algunos datos necesarios para garantizar el funcionamiento adecuado de la estructura
 
 ## **Heap**
 
