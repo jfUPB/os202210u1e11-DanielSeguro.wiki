@@ -1,4 +1,4 @@
-### **Teoría**
+# **Teoría**
 
 ## **Stack**
 
@@ -8,7 +8,7 @@ Es una estructura dinámica de datos que almacena la información sobre las subr
 
 Es una estructura dinámica de datos utilizada para almacenar datos en ejecución. El heap permite reservar memoria dinámicamente, es decir, es el encargado de que la "magia" de la memoria dinámica ocurra. Las variables globales y estáticas también son almacenadas allí.
 
-### **Métodos**
+# **Métodos**
 
 ## **CreateEventList**
 
